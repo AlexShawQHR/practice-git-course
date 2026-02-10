@@ -9,3 +9,14 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    # Limit how many PRs Dependabot opens at once
+    open-pull-requests-limit: 5
+    # Group updates together to reduce PR noise
+    groups:
+      dev-dependencies:
+        patterns:
+          - "@types/*"
+          - "eslint*"
+        update-types:
+          - "minor"
+          - "patch"
